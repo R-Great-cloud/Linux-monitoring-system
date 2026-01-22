@@ -1,0 +1,11 @@
+User
+  |
+  v
+Bash Script
+  |
+  v
+Linux System Commands
+(hostname, uptime, free, top, df, ip)
+  |
+  v
+Terminal Output
